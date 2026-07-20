@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "multi-search-engine",
+  "ownerHandle": "gpyangyoujun",
+  "installedVersion": "2.1.3",
+  "installedAt": 1783911540842,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "c0624c09d52931dd5cb9526d2519ec09a4bc117ce83b36936be79631ddfe1536",
+    "integrity": "sha256-wGJMCdUpMd1cuVJtJRnsCaS8EXzoOzaTa+eWMd3+FTY="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "a089b7928eeff57cc50dfa87cfe6f630f227dafc3ed7f92af043b7edb0866796"
+  }
+}

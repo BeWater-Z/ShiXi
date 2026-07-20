@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "skills": {
+    "skillhub-preference": {
+      "name": "Skillhub Preference",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=skillhub-preference",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-07-13T07:55:00Z"
+    },
+    "find-skills": {
+      "name": "Find Skills",
+      "zip_url": "https://api.skillhub.cn/api/v1/download?slug=find-skills",
+      "source": "community",
+      "version": "1.0.0",
+      "installedAt": "2026-07-13T07:55:01Z"
+    }
+  }
+}

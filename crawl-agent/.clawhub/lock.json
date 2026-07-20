@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "skills": {
+    "clean-content-fetch": {
+      "version": "1.0.5",
+      "installedAt": 1784430903508,
+      "registry": "https://clawhub.ai",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "1463a5e29c05e045dc6c113e0b22ca2d4120f3706e91a76e349d9a2761b3e978",
+        "integrity": "sha256-FGOl4pwF4EXcbBE+CyLKLUEg83BukaduNJ2aJ2Gz6Xg="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "0088ffca1473314dfa40acbf0b718b60841b7af50e16ce0f08eb2d6d2fe94a28"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/clean-content-fetch/card?ownerHandle=jllyzzd&version=1.0.5",
+          "sha256": "f0dafcae9663539dd5c4dcf8006b76411ecba2a329f0f37037ab333d19527473",
+          "size": 2326,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "e14fb3849d000cf680f5b81e87a72c55dd962cee65c212364711fa3c20ccf84c",
+          "bundleFingerprints": [
+            "efa810dcc8b2ed97ba34599994e17f76e33aea7cbb4568438a2530dae0875419"
+          ],
+          "files": [
+            {
+              "path": "references/usage.md",
+              "size": 440,
+              "sha256": "9c91ec32302e258b66d7d5b6afed6a06ce85b57fc2ab31ff90e90ee7d65c771a",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/site-overrides.example.json",
+              "size": 145,
+              "sha256": "6da2bdc56d6220e8eacfaa7d8850855e4e4f9304c69764e5bbd3c2e365719c4e",
+              "contentType": "application/json"
+            },
+            {
+              "path": "references/selectors.md",
+              "size": 205,
+              "sha256": "c35fb7f4e6bbbae5d9443acda677b2b053d6fd0c169fb745f0877f3c0bd63057",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/release-1.0.1.md",
+              "size": 3227,
+              "sha256": "c35c8f5723774232fd478a8de190dab21bd62a1cca47e708cbf663d1ebfadd9d",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 2906,
+              "sha256": "0088ffca1473314dfa40acbf0b718b60841b7af50e16ce0f08eb2d6d2fe94a28",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This is a simple test skill that only tells the agent to reply with a hello message and confirm the skill system works.",
+          "model": "gpt-5.5",
+          "checkedAt": 1779956346553,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777525744609
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 54
+              },
+              "checkedAt": 1780085805305
+            },
+            "skillSpector": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "score": 0,
+              "severity": "LOW",
+              "recommendation": "SAFE",
+              "issueCount": 0,
+              "scannerVersion": "2.0.0",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1779956319861
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    }
+  }
+}

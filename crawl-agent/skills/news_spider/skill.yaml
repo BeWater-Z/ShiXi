@@ -1,0 +1,56 @@
+name: news_spider
+description: 新闻爬虫工具 - 爬取热点资讯15条，清洗广告和无关内容，输出JSON
+version: 1.0.0
+
+spider:
+  max_count: 15
+  request_interval: 1.5
+  request_timeout: 15
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+filter:
+  remove_selectors:
+    - "script"
+    - "style"
+    - "iframe"
+    - "noscript"
+    - ".ad"
+    - ".advertisement"
+    - ".banner"
+    - ".nav"
+    - ".navbar"
+    - ".navigation"
+    - ".header"
+    - ".footer"
+    - ".sidebar"
+    - ".aside"
+    - ".comment"
+    - ".comments"
+    - ".recommend"
+    - ".related"
+    - ".popup"
+    - ".modal"
+    - ".toast"
+    - ".cookie"
+    - "[class*='ad']"
+    - "[class*='banner']"
+    - "[class*='nav-']"
+    - "[class*='sidebar']"
+    - "[class*='comment']"
+    - "[class*='recommend']"
+    - "[id*='ad']"
+    - "[id*='sidebar']"
+    - "[id*='comment']"
+
+output:
+  directory: ./output/
+  filename: news_result.json
+  encoding: utf-8
+  pretty_print: true
+
+logging:
+  level: ERROR
+  suppress_libs:
+    - urllib3
+    - requests
+    - charset_normalizer

@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "agents": {
+    "main": {
+      "permissions": [
+        "read",
+        "write",
+        "edit",
+        "exec",
+        "web_search",
+        "web_fetch"
+      ],
+      "read_paths": [
+        "AGENTS.md",
+        "SOUL.md",
+        "IDENTITY.md",
+        "TOOLS.md",
+        "skills/"
+      ],
+      "write_paths": [
+        "memory/"
+      ],
+      "forbidden": [
+        "agent-browser"
+      ]
+    },
+    "crawl-agent": {
+      "permissions": [
+        "exec(python3)",
+        "web_fetch"
+      ],
+      "domains": [
+        "thepaper.cn",
+        "news.cn",
+        "people.com.cn"
+      ],
+      "read_paths": [
+        "skills/crawl-agent-skill/",
+        "output/"
+      ],
+      "write_paths": [
+        "output/"
+      ]
+    },
+    "write-agent": {
+      "permissions": [],
+      "domains": [
+        "api.deepseek.com"
+      ],
+      "read_paths": [
+        "skills/write-agent-skill/",
+        "output/",
+        "config.json"
+      ],
+      "write_paths": [],
+      "forbidden": [
+        "write",
+        "exec"
+      ]
+    },
+    "publish-agent": {
+      "permissions": [
+        "exec(node)",
+        "exec(agent-browser)"
+      ],
+      "domains": [
+        "zhihu.com",
+        "weibo.com",
+        "tieba.baidu.com"
+      ],
+      "read_paths": [
+        "skills/publish-agent-skill/",
+        "data/"
+      ],
+      "write_paths": [
+        "data/screenshots/",
+        "data/system_log.txt"
+      ],
+      "browser": {
+        "xvfb": ":99",
+        "screenshot": true,
+        "filter": true
+      }
+    }
+  },
+  "security": {
+    "credential": ".env",
+    "gitignore": [
+      "data/cookies_*.json",
+      "config.json",
+      ".env",
+      "*.log"
+    ],
+    "content_filter": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "clean-content-fetch",
+  "installedVersion": "1.0.5",
+  "installedAt": 1784430903508,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "1463a5e29c05e045dc6c113e0b22ca2d4120f3706e91a76e349d9a2761b3e978",
+    "integrity": "sha256-FGOl4pwF4EXcbBE+CyLKLUEg83BukaduNJ2aJ2Gz6Xg="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "0088ffca1473314dfa40acbf0b718b60841b7af50e16ce0f08eb2d6d2fe94a28"
+  }
+}

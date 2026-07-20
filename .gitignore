@@ -1,0 +1,21 @@
+# Sensitive files - DO NOT COMMIT
+config.json
+.env
+*.log
+node_modules/
+
+# Login states - DO NOT COMMIT
+data/cookies_*.json
+data/cookies_zhihu.json
+~/.agent-browser/*.json
+
+# Runtime data - gitignored
+output/news_result.json
+data/screenshots/
+data/system_log.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
